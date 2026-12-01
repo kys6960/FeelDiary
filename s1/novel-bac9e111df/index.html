@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>지은과 도윤의 일기 시즌 1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gaegu:wght@400;700&family=Gowun+Dodum&display=swap">
+<style>
+/* 레이아웃: 한 권의 소설 — 가운데 한 단, 장마다 해설(명조) · 두 일기(손글씨 카드) · 모찌두부 · 떡밥 */
+:root{
+  --bg:#f7f3ee; --paper:#fffdf9; --fg:#2c2730; --muted:#756b72; --line:#e6dcd8; --jieun:#fff3b8; --doyun:#dbe8f7; --pen:#46679c; --accent:#b2577a;
+  --serif:'Gowun Batang','Batang',serif; --hand:'Gaegu','Nanum Pen Script',cursive; --ui:'Gowun Dodum','Malgun Gothic',sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1b181d;--paper:#252128;--fg:#ece6ec;--muted:#a79ca6;--line:#3a333d;--jieun:#4a4120;--doyun:#22344a;--pen:#9fc0ef;--accent:#e58bae;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b181d;--paper:#252128;--fg:#ece6ec;--muted:#a79ca6;--line:#3a333d;--jieun:#4a4120;--doyun:#22344a;--pen:#9fc0ef;--accent:#e58bae;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);line-height:1.85;font-size:17px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 80px}
+.book{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+.cover h1{font-size:clamp(26px,5.4vw,38px);line-height:1.3;margin:0 0 18px;text-wrap:balance}
+.cover p{margin:0 0 12px;color:var(--fg)}
+.cover p:last-child{color:var(--muted);font-size:14px;font-family:var(--ui)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px 8px;font-family:var(--ui);font-size:13px}
+nav.toc a{color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-variant-numeric:tabular-nums}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--accent);border-color:var(--accent);outline:none}
+.ch{display:flex;flex-direction:column;gap:18px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:16px}
+.chh{display:flex;flex-direction:column;gap:2px}
+.chh .num{font-family:var(--ui);font-size:13px;letter-spacing:.06em;color:var(--accent)}
+.chh h2{margin:0;font-size:22px;line-height:1.4;text-wrap:balance}
+.narr p{margin:0 0 10px}
+.diary{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px 16px}
+.dh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:8px;font-family:var(--ui)}
+.dh .who{font-weight:700;font-size:14px}
+.dh .meta{font-size:12.5px;color:var(--muted)}
+.db{font-family:var(--hand);font-size:21px;line-height:1.55}
+.db p{margin:0 0 6px}
+.diary.jieun .who{color:var(--accent)}
+.diary.jieun .db p:last-child{background:linear-gradient(transparent 55%,var(--jieun) 55%);display:inline}
+.diary.doyun{border-left:3px solid var(--pen)}
+.diary.doyun .who{color:var(--pen)}
+.diary.doyun .db{color:var(--pen)}
+.mochi{margin:0;font-family:var(--ui);font-size:15px;color:var(--muted);display:flex;flex-direction:column;gap:2px}
+.mochi span{font-size:11.5px;letter-spacing:.08em}
+.tease{margin:0;font-weight:700;font-size:16.5px}
+.tease::before{content:"";display:block;width:28px;height:2px;background:var(--accent);margin-bottom:10px}
+.end{font-family:var(--ui);font-size:13px;color:var(--muted);text-align:center}
+</style></head><body>
+<article class="book">
+<header class="cover"><h1>지은과 도윤의 일기 — 시즌 1 「토끼 키링」</h1><p>같은 동네에 사는 줄도 몰랐던 두 사람이, 편의점 계산대에 떨어진 토끼 키링 하나로 일주일에 두 번 만나는 사이가 된다. 둘 다 상대를 생각하며 일기를 쓰고 있다는 건 읽는 사람만 안다.</p><p>김지은, 스물여섯. IT 회사 마케팅 3년 차. 지하철로 한 시간을 출근하고, 가끔 예고 없는 야근을 한다. 일기는 길다. 그날의 작은 행복을 적고, 자책하다가, 제 손으로 제 등을 토닥이고 끝낸다. 새는 텀블러를 아직도 들고 다니고, 알람은 다섯 개를 맞춰 두고, 스티커에는 3만 원을 쓰면서 택시비에는 운다.</p><p>서도윤, 스물셋. 공대 4학년 취업 준비생. 평일에는 도서관, 주말 오후에는 동네 편의점 계산대에 선다. 일기는 세 줄이다. 숫자가 먼저 오고, 감정은 맨 끝에 한 단어. &quot;괜찮음&quot;이라고 적은 날에는 새벽에 한 줄이 덧붙는다.</p><p>이 이야기는 일기 앱 속 두 사람이 날마다 쓰는 일기로 이어지는 연재 소설이다. 사람도 가게도 모두 지어낸 것이다.</p></header>
+<nav class="toc" aria-label="차례"><a href="#d1">1일째 (토)</a><a href="#d2">2일째 (일)</a><a href="#d3">3일째 (월)</a><a href="#d4">4일째 (화)</a><a href="#d5">5일째 (수)</a><a href="#d6">6일째 (목)</a><a href="#d7">7일째 (금)</a><a href="#d8">8일째 (토)</a><a href="#d9">9일째 (일)</a><a href="#d10">10일째 (월)</a><a href="#d11">11일째 (화)</a><a href="#d12">12일째 (수)</a><a href="#d13">13일째 (목)</a><a href="#d14">14일째 (금)</a><a href="#d15">15일째 (토)</a><a href="#d16">16일째 (일)</a><a href="#d17">17일째 (월)</a><a href="#d18">18일째 (화)</a><a href="#d19">19일째 (수)</a><a href="#d20">20일째 (목)</a><a href="#d21">21일째 (금)</a><a href="#d22">22일째 (토)</a><a href="#d23">23일째 (일)</a><a href="#d24">24일째 (목)</a><a href="#d25">25일째 (금)</a><a href="#d26">26일째 (토)</a></nav>
+<section class="ch" id="d1"><header class="chh"><span class="num">1일째 (토)</span><h2>둘은 아직 이름도 모른다</h2></header>
+<div class="narr"><p>토요일 오후, 동네 편의점의 문 종이 울렸다. 들어온 손님은 에코백을 배 앞으로 끌어안고 있었고, 손님이 지나간 바닥에는 갈색 물방울이 띄엄띄엄 떨어졌다. 계산대 안의 알바생은 무슨 일이냐고 묻지 않았다. 손이 먼저 움직였다.</p><p>두 사람은 서로의 이름을 모른다. 같은 동네에 산다는 것도 모른다. 그날 밤 둘은 각자의 방에서 같은 오후를 일기에 적었다. 한 사람은 길게, 한 사람은 세 줄로.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑고 바람 · 기분 민망</span></div><div class="db">
+<p>오늘의 교훈: 텀블러를 믿지 말 것.</p>
+<p>토요일이라 동네 카페에서 다꾸나 하려고 나왔는데, 가방 안에서 텀블러가 또 샜다. &#x27;또&#x27;가 중요하다. 에코백이 라떼색이 됐다.</p>
+<p>급하게 편의점에 들어가서 물티슈를 계산하는데, 알바생이 아무 말 없이 종이타월을 한 뭉치 뜯어 줬다. 그리고 봉투를 두 장 줬다. 한 장은 젖은 거, 한 장은 안 젖은 거 넣으라고.</p>
+<p>사고 친 나보다 그쪽이 더 침착해서 웃겼다. 고맙다는 말을 세 번이나 했다. 세 번은 좀 많았다. 세 번째는 나가다가 문 앞에서 돌아서서 했다. 그건 정말 없어도 됐다.</p>
+<p>오늘의 소확행: 남이 내 일을 나보다 차분하게 수습해 주는 것.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 그저 그럼</span></div><div class="db">
+<p>알바 6시간. 손님 112명.</p>
+<p>에코백에서 커피 흐르는 손님 옴. 종이타월 줌.</p>
+<p>고맙다고 세 번 함.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;봉투 두 장의 다정함, 오늘 누가 받았을까.&quot;</p>
+<p class="tease">에코백에 달려 있던 작고 흰 토끼가 지금 어디 있는지, 아직 아무도 모른다.</p>
+</section>
+<section class="ch" id="d2"><header class="chh"><span class="num">2일째 (일)</span><h2>계산대 밑에 작은 토끼가 있었다</h2></header>
+<div class="narr"><p>일요일, 지은은 침대에 엎드려 지하철 분실물 센터 누리집을 위아래로 훑었다. 금요일 퇴근길에 지나온 역을 하나씩 떠올리면서.</p><p>같은 시각, 편의점에서는 교대를 앞둔 도윤이 바닥을 닦고 있었다. 계산대 밑 먼지 사이에서, 걸레 끝에 작고 흰 것이 걸려 나왔다. 지하철은 틀렸다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">흐림 · 기분 시무룩</span></div><div class="db">
+<p>키링이 없어졌다. 먼작귀 토끼 키링. 작년에 줄 서서 산 거.</p>
+<p>금요일 퇴근길 지하철에서 떨어뜨린 것 같다. 분실물 센터 검색까지 해 봤는데 없다. 비슷한 것도 없다.</p>
+<p>이 나이에 키링 하나로 이렇게까지 슬퍼도 되나 싶은데… 된다. 슬프다. 슬픈 건 슬픈 거다.</p>
+<p>빨래 돌리고 떡볶이는 참았다. 그건 잘했다. 오늘 잘한 건 그거 하나다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">흐림 · 기분 그저 그럼</span></div><div class="db">
+<p>교대 전 청소하다 계산대 밑에서 토끼 키링 주움.</p>
+<p>어제 그 에코백에 달려 있던 거 같음.</p>
+<p>분실물 상자 말고 앞치마 주머니에 넣음. 직접 주는 게 맞는 듯.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;잃어버린 것도, 주운 것도 마음이 쓰이는 날이야.&quot;</p>
+<p class="tease">지은은 지하철을 뒤졌다. 키링은 앞치마 주머니 안에 있다.</p>
+</section>
+<section class="ch" id="d3"><header class="chh"><span class="num">3일째 (월)</span><h2>지은은 지하철을, 도윤은 하천길을 본다</h2></header>
+<div class="narr"><p>월요일 아침, 지은은 만원 지하철에서 한 시간을 서서 갔다. 도윤은 도서관 3층 창가에서 메일함을 열었다 닫았다.</p><p>밤 9시 무렵, 하천길에는 걷는 사람과 뛰는 사람이 섞여 있었다. 지은은 뒤에서 발소리가 다가올 때마다 옆으로 한 걸음 비켜섰다. 그날 그녀를 앞질러 간 사람이 몇이었는지, 그중에 누가 있었는지는 어느 일기에도 없다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑음 · 기분 의욕</span></div><div class="db">
+<p>월요일의 나는 늘 갓생러다. 6시 반 기상 성공. 알람은 세 개만 껐다. 다섯 개 중 세 개면 선방이다.</p>
+<p>출근길에 데이식스 듣고, 점심엔 샐러드. 저녁엔 하천길 밤 산책 30분.</p>
+<p>산책하다가 뛰는 사람들이 지나갈 때마다 괜히 비켜 줬다. 다들 진짜 열심히 산다. 나는 걷는 것만으로 숨이 찬데.</p>
+<p>키링 없는 에코백이 허전하다. 가방 들 때마다 손이 그 자리로 간다. 없는 거 알면서. 내일은 수요일 같은 화요일이 오겠지.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 지침</span></div><div class="db">
+<p>러닝 6km · 33분. 하천길.</p>
+<p>서류 결과 아직. 메일 새로고침 41번.</p>
+<p>앞치마에서 키링 꺼내 책상에 둠. 왜 보고 있는지 모르겠음.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;기다리는 것도 하루를 쓰는 일이야. 오늘 잘 썼어.&quot;</p>
+<p class="tease">내일 밤, 다리 밑에서 한 사람만 상대를 알아본다.</p>
+</section>
+<section class="ch" id="d4"><header class="chh"><span class="num">4일째 (화)</span><h2>도윤만 알아봤다</h2></header>
+<div class="narr"><p>하천길 다리 밑에는 가로등이 하나 있다. 화요일 밤, 그 아래에서 걷던 사람과 뛰던 사람이 엇갈렸다. 뛰던 쪽이 속도를 줄이고 고개를 숙였다. 걷던 쪽도 따라 숙였다.</p><p>인사는 3초쯤 걸렸다. 뛰던 사람은 스무 걸음쯤 가서 한 번 뒤를 돌아봤고, 걷던 사람은 그 자리에 조금 더 서 있었다. 같은 인사를 두고, 두 사람은 그날 밤 서로 다른 일기를 썼다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">쌀쌀 · 기분 평온</span></div><div class="db">
+<p>오늘도 밤 산책. 하천길 다리 밑을 지나는데, 뛰던 사람이 내 앞에서 속도를 줄이더니 고개를 꾸벅 했다.</p>
+<p>나도 엉겁결에 꾸벅. 누구지? 회사 사람은 아닌데. 동네 사람인가. 집에 와서까지 얼굴을 떠올려 봤는데 끝내 모르겠다.</p>
+<p>모르는 사람한테 인사받는 것도 나쁘지 않다. 동네가 조금 내 동네 같아졌다.</p>
+<p>오늘의 소확행: 다리 밑 가로등이 오늘따라 따뜻한 색이었던 것.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">쌀쌀 · 기분 민망</span></div><div class="db">
+<p>러닝 5km. 다리 밑에서 그 손님 봄.</p>
+<p>인사함. 저쪽도 인사함. 근데 못 알아본 얼굴이었음.</p>
+<p>키링 얘기 할 뻔. 앞치마 안 입으면 그냥 뛰는 사람인 거 깜빡함.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;알아봐 주지 않아도, 먼저 건넨 인사는 남아.&quot;</p>
+<p class="tease">내일은 비. 둘 다 괜찮지 않은 수요일이 온다.</p>
+</section>
+<section class="ch" id="d5"><header class="chh"><span class="num">5일째 (수)</span><h2>둘 다 괜찮지 않았던 수요일</h2></header>
+<div class="narr"><p>수요일에는 아침부터 비가 왔다. 지은의 사무실 형광등은 밤 9시가 넘도록 꺼지지 않았다. 도윤의 메일함에는 오후 늦게 한 통이 들어왔다. 제목만 읽어도 끝까지 읽은 것과 같은 메일이었다.</p><p>둘 다 그날 일기를 괜찮다는 쪽으로 맺었다. 한 사람의 방은 자정 전에 불이 꺼졌다. 다른 한 사람의 방은 새벽 두 시가 넘어 한 번 더 켜졌다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">비 · 기분 지침</span></div><div class="db">
+<p>기습 야근. 9시 반 퇴근. 월요일의 갓생러는 어디 갔나. 화요일까지는 있었는데.</p>
+<p>집에 와서 로제떡볶이 시켰다. 배달비 3,500원. 다 먹고 나서 자책 일기 쓰는 중. 국물까지 먹은 건 쓰지 않겠다.</p>
+<p>…근데 오늘은 자책 말고 칭찬도 하나. 마감 맞췄다. 팀장님이 &quot;고생했어&quot; 했다. 그걸로 떡볶이 값은 했다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">비 · 기분 그저 그럼</span></div><div class="db">
+<p>서류 탈락 메일 옴.</p>
+<p>괜찮음.</p>
+<p>(02:14 덧붙임) 떨어진 거, 사실 좀 별로였다. 내일 다른 데 다시 쓴다.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;괜찮지 않은 날도 일기에 적었으니, 그걸로 오늘 몫은 했어.&quot;</p>
+<p class="tease">내일, 도윤이 펜을 든다.</p>
+</section>
+<section class="ch" id="d6"><header class="chh"><span class="num">6일째 (목)</span><h2>도윤이 펜을 들었다</h2></header>
+<div class="narr"><p>목요일 오후, 도윤은 점장님에게 A4 한 장과 매직을 빌렸다. 글씨를 다 쓰고도 한참 종이를 내려다보다가, 남은 자리에 매직을 다시 댔다.</p><p>그 시각 지은은 골목 카페에 앉아 있었다. 돌아오는 길, 그녀가 탄 택시는 편의점 앞길로 가지 않았다. 유리문 옆에는 새 종이 한 장이 비를 피해 붙어 있었다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">비 · 기분 기쁨</span></div><div class="db">
+<p>반차 내고 병원 갔다가 골목 카페에서 혼자 라떼. 텀블러는 집에 두고 왔다. 반성의 의미로. 텀블러도 나도 반성 중이다.</p>
+<p>새 스티커 세트 3만 원 샀다. 하나도 안 아깝다. 오히려 싸게 산 기분이다.</p>
+<p>근데 오는 길에 비까지 오는데 버스 놓쳐서 택시 8,000원. 이건 너무 아깝다. 인생은 이렇게 불공평하다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">비 · 기분 결심</span></div><div class="db">
+<p>점장님한테 부탁해서 편의점 유리문 옆에 안내문 붙임.</p>
+<p>&quot;토끼 키링 주인분 — 주말 오후 계산대에서 돌려드립니다.&quot;</p>
+<p>그림은 왜 그렸는지 모르겠음. 토끼 귀가 너무 길게 됨.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;누군가를 위해 쓴 글씨는, 삐뚤어도 예뻐.&quot;</p>
+<p class="tease">유리문 옆에서, 귀가 긴 토끼가 주인을 기다린다.</p>
+</section>
+<section class="ch" id="d7"><header class="chh"><span class="num">7일째 (금)</span><h2>안내문 앞에서 지은이 웃었다</h2></header>
+<div class="narr"><p>금요일 밤에도 비는 그치지 않았다. 지은은 우산을 쓰고 아이스크림을 사러 나갔다가 유리문 앞에서 걸음을 멈췄다. 한참 동안 안으로 들어가지 않았다.</p><p>같은 시각 도윤은 하천길을 뛰고 있었다. 비 때문에 길에는 사람이 거의 없었다. 자기가 그린 토끼 앞에 지금 누가 서 있는지, 그는 알 길이 없었다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">비 · 기분 설렘</span></div><div class="db">
+<p>퇴근길에 우산 쓰고 아이스크림 사러 동네 편의점 갔는데, 문 옆에 손글씨 안내문이 붙어 있었다.</p>
+<p>&quot;토끼 키링 주인분 — 주말 오후 계산대에서 돌려드립니다.&quot; 그리고 귀가 엄청 긴 토끼 그림.</p>
+<p>내 키링이다!!! 지하철이 아니었다!! 일주일 동안 죄 없는 지하철만 원망했다.</p>
+<p>그림이 너무 웃겨서 편의점 앞에서 혼자 웃었다. 우산 쓴 채로 사진도 찍었다. 이건 다이어리에 붙여야 해.</p>
+<p>주말 오후 계산대면… 그 봉투 두 장 알바생인가? 내일 가 봐야지. 텀블러는 두고.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">비 · 기분 설렘</span></div><div class="db">
+<p>러닝 5km · 27분. 비 맞으면서 뜀. 개인 기록.</p>
+<p>내일 알바.</p>
+<p>왜 기대되지.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;내일이 기다려지는 밤, 그게 오늘의 선물이야.&quot;</p>
+<p class="tease">내일은 토요일 오후. 지은은 텀블러를 두고, 계산대로 간다.</p>
+</section>
+<section class="ch" id="d8"><header class="chh"><span class="num">8일째 (토)</span><h2>키링이 주인에게 돌아왔다</h2></header>
+<div class="narr"><p>토요일 오후 2시, 지은은 편의점 건너편 골목에서 휴대폰 시계를 두 번 확인했다. 계산대의 도윤은 2시 정각부터 문 종이 울릴 때마다 고개를 들었다. 몇 번이었는지는 세지 않았다. 세지 않는 건 그답지 않은 일이었다.</p><p>손님이 나간 뒤 그는 유리문 옆으로 가서 테이프 네 귀퉁이를 천천히 뗐다. 휴지통은 두 걸음 옆에 있었다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑음 · 기분 설렘</span></div><div class="db">
+<p>텀블러는 두고, 정말 두고 편의점에 갔다. 오후 2시 3분. 딱 맞춰 가면 기다린 사람 같아서 일부러 3분 늦게. 기다린 사람 맞으면서.</p>
+<p>&quot;저… 안내문 보고 왔는데요.&quot; 했더니 알바생이 앞치마 주머니에서 바로 키링을 꺼냈다. 상자가 아니라 주머니에서.</p>
+<p>명찰에 &#x27;서도윤&#x27;이라고 쓰여 있었다. 토끼 귀를 그렇게 길게 그린 사람 이름이 서도윤이구나.</p>
+<p>그림 웃겼다고 말할 뻔했는데 참았다. 대신 고맙다고 했다. 이번엔 두 번만. 늘었다, 나.</p>
+<p>오늘의 소확행: 잃어버린 게 &#x27;주운 사람의 주머니&#x27;에 있었다는 것.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 멍</span></div><div class="db">
+<p>알바 6시간. 손님 98명. 2시 3분에 그 손님 옴.</p>
+<p>키링 돌려줌. 고맙다고 두 번 함. 주머니가 가벼움.</p>
+<p>안내문 뗌. 버리려다 접어서 가방에 넣음.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;돌아간 건 키링인데, 주머니엔 뭐가 남았을까.&quot;</p>
+<p class="tease">도윤은 안내문을 버리지 않았다. 지은은 모른다.</p>
+</section>
+<section class="ch" id="d9"><header class="chh"><span class="num">9일째 (일)</span><h2>붕어빵 세 마리</h2></header>
+<div class="narr"><p>일요일, 지은은 붕어빵 노점 앞에 오래 서 있었다. 뒤에 줄이 생긴 뒤에야 주문을 했다. 노점 사장님이 봉투를 건네며 한마디 했고, 지은은 대답 대신 웃기만 했다.</p><p>계산대를 건너간 봉투에서는 아직 김이 났다. 봉투가 건너가는 동안 손님은 묻지도 않은 말을 하나 했다. 알바생은 그 말을 어디에도 받아 적지 않았다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑음 · 기분 좋음</span></div><div class="db">
+<p>받기만 하면 안 될 것 같아서 붕어빵을 샀다. 팥 두 개, 슈크림 하나. 취향을 몰라서 섞었다. 마케터의 리스크 분산이다.</p>
+<p>&quot;어제 고마워서요&quot; 하고 봉투를 내밀었더니 도윤 씨가 &quot;아, 저 팥 좋아해요&quot; 했다. 다행이다.</p>
+<p>내 이름도 말했다. &quot;저는 지은이에요.&quot; 왜 이름을 말했는지 모르겠다. 묻지도 않았는데. 이불킥 예약.</p>
+<p>붕어빵 사장님이 &quot;데이트 가요?&quot; 했던 건 비밀로 하자. 일기에만.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 배부름</span></div><div class="db">
+<p>알바 6시간. 붕어빵 3개 받음.</p>
+<p>팥 2 · 슈크림 1. 슈크림은 점장님 드림.</p>
+<p>이름 지은. 메모 안 함. 안 해도 외워짐.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;따뜻한 건 손에서 먼저 식고, 마음에선 늦게 식어.&quot;</p>
+<p class="tease">둘은 평일 밤에도, 이미 만나고 있었다.</p>
+</section>
+<section class="ch" id="d10"><header class="chh"><span class="num">10일째 (월)</span><h2>다리 밑의 그 사람이었다</h2></header>
+<div class="narr"><p>월요일 밤, 다리 밑 가로등은 지난주 화요일과 같은 자리에 있었다. 뛰어오던 사람이 이번에는 속도를 줄이는 데서 그치지 않고 멈춰 섰다. 걷던 사람도 섰다. 가로등 아래에서 둘은 처음으로 서로를 마주 봤다.</p><p>주고받은 말은 두 마디였다. 도윤의 시계는 그동안에도 멈추지 않았고, 그만큼의 시간이 기록에 그대로 찍혔다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑음 · 기분 설렘</span></div><div class="db">
+<p>밤 산책 30분. 다리 밑에서 또 뛰던 사람이 속도를 줄이고 꾸벅.</p>
+<p>이번엔 알아봤다. 도윤 씨였다!! 지난주 화요일의 그 인사도 도윤 씨였던 거다.</p>
+<p>앞치마를 안 입으면 완전 다른 사람 같다. 나는 일주일 동안 모르는 사람한테 인사받은 줄 알았다. &#x27;동네가 조금 내 동네 같아졌다&#x27;고 일기에 쓴 사람 누구냐. 나다.</p>
+<p>&quot;아, 그때도…&quot; 했더니 &quot;네, 그때도요&quot; 하고 다시 뛰어갔다. 뒷모습이 웃고 있었던 것 같다. 아마도.</p>
+<p>동네에 아는 사람이 한 명 생겼다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 좋음</span></div><div class="db">
+<p>러닝 6km · 34분.</p>
+<p>다리 밑에서 지은 씨 봄. 이번엔 알아봄.</p>
+<p>1분 늦어짐. 기록은 손해. 다른 건 이득.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;다시 만난 인사는 처음보다 조금 더 따뜻해.&quot;</p>
+<p class="tease">둘은 아직 모른다, 지금까지 몇 번을 스쳤는지.</p>
+</section>
+<section class="ch" id="d11"><header class="chh"><span class="num">11일째 (화)</span><h2>같은 길, 같은 시간</h2></header>
+<div class="narr"><p>화요일 점심, 회사 앞 카페에서 지은은 빨대를 문 채 한참 창밖을 봤다. 커피는 거의 줄지 않았다.</p><p>그날 밤 도윤은 다리 밑에서 시계를 멈추지 않은 채 서 있었다. &quot;오실래요?&quot;를 꺼내기 전에 그가 얼마나 망설였는지는 일기에 없다. 서 있던 시간만 분 단위로 적혀 있다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">흐림 · 기분 멍</span></div><div class="db">
+<p>점심에 회사 앞 카페에서 멍하니 있다가 깨달았다. 나는 매일 밤 9시쯤 하천길을 걷고, 도윤 씨는 매일 밤 9시쯤 하천길을 뛴다.</p>
+<p>그럼 지금까지 몇 번이나 스쳤을까. 뛰는 사람이 지나갈 때마다 비켜 줬는데, 그중에 도윤 씨도 있었겠지. 나는 도윤 씨한테 몇 번이나 길을 비켜 줬을까.</p>
+<p>밤에 다리 밑에서 잠깐 이야기했다. 수요일마다 동네 러닝 크루가 뛰는데, 내일이 &#x27;체험 날&#x27;이란다.</p>
+<p>&quot;오실래요?&quot; 했는데 내가 &quot;네!&quot; 했다. 나는 3km도 못 뛴다. 왜 &quot;네!&quot; 했지. 느낌표까지.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">흐림 · 기분 설렘</span></div><div class="db">
+<p>러닝 5km. 다리 밑에서 3분 서 있음. 러닝 중 정지 최장 기록.</p>
+<p>크루 체험 날 말함. 온다고 함.</p>
+<p>체험 코스 3km. 너무 긴가.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;같은 길을 걸어온 줄 몰랐던 날들도, 다 오늘로 이어졌어.&quot;</p>
+<p class="tease">코스는 3km. 도윤은 지은의 속도를 모른다.</p>
+</section>
+<section class="ch" id="d12"><header class="chh"><span class="num">12일째 (수)</span><h2>3km는 생각보다 길었다</h2></header>
+<div class="narr"><p>수요일 저녁, 하천길 출발선에 형광 조끼를 입은 사람이 열댓 명 모였다. 그 가운데 출근 가방을 아직 어깨에 멘 사람이 하나 있었다. 출발 신호가 울리자 도윤은 늘 서던 맨 앞을 두고 맨 뒤로 갔다.</p><p>결승점에서 크루 한 사람이 한마디를 던졌다. 도윤은 대꾸하지 않고 허리를 숙였다. 그날 밤 그의 휴대폰에는 연락처가 하나 늘었다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑음 · 기분 피곤</span></div><div class="db">
+<p>퇴근하자마자 운동화 신고 하천길. 크루 사람들이 다 너무 친절해서 도망칠 수가 없었다. 친절은 때로 함정이다.</p>
+<p>1km: 할 만하다. 2km: 이게 체험이라고? 2.6km: 스물여섯의 폐는 여기까지인가 보다.</p>
+<p>도윤 씨는 원래 엄청 빠른 사람인데 오늘은 계속 내 옆에서 뛰었다. &quot;숨 쉬는 거 잊으셨어요&quot; 하면서.</p>
+<p>끝나고 크루 누가 &quot;도윤이가 사람 데려온 건 처음인데&quot; 했다. 도윤 씨는 못 들은 척 신발 끈을 다시 묶었다.</p>
+<p>크루 단톡방에 들어가면서 도윤 씨 연락처도 생겼다. 크루 사람들은 다 말을 놓는데 도윤 씨랑만 아직 존댓말이다. 동갑 같은데.</p>
+<p>3km 완주. 걸은 구간은 다섯 번… 세지 않기로.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 최고</span></div><div class="db">
+<p>크루 러닝 3km · 24분. 평소보다 8분 느림.</p>
+<p>신발 끈 2번 묶음. 풀린 적 없음.</p>
+<p>제일 느렸음. 제일 좋았음. 저장 이름 &#x27;지은 씨&#x27;. 3분 고민함.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;느리게 간 길이 더 오래 기억에 남아.&quot;</p>
+<p class="tease">이름 세 글자에 3분. 내일은 한 줄에 세 시간이 걸린다.</p>
+</section>
+<section class="ch" id="d13"><header class="chh"><span class="num">13일째 (목)</span><h2>답이 없는 세 시간</h2></header>
+<div class="narr"><p>목요일 오후 6시 2분, 도윤은 문자 한 줄을 보냈다. 그 시각 지은은 회의실에 있었고, 휴대폰은 자리 책상 위에 엎어져 있었다. 회의실 유리벽 밖으로 비가 내렸다.</p><p>같은 날 도윤은 인적성 검사 접수 화면을 채웠다. 이름, 연락처, 생년. 생년 칸에는 숫자 두 자리가 들어갔다. 지은이 한 번도 물어본 적 없는 숫자였다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">비 · 기분 울컥</span></div><div class="db">
+<p>야근에 회의까지. 6시에 들어간 회의가 9시에 끝났다. 밖엔 비가 쏟아지고, 종아리는 어제 3km 때문에 계단마다 비명.</p>
+<p>자리에 와서 폰을 보니 문자가 와 있었다. 도윤 씨. &quot;서류 붙었어요.&quot; 딱 한 줄. 보낸 시각 6시 2분. 세 시간이나 지났다.</p>
+<p>회사 화장실에서 혼자 &quot;와!!&quot; 해 버렸다. 옆 칸에 아무도 없어서 다행이었다. 남의 서류 합격에 내가 왜 울컥하지.</p>
+<p>&quot;축하해요!! 진짜 진짜요!!&quot; 보냈다. 느낌표가 여섯 개였다. 지우려다 그냥 보냈다. 늦은 만큼은 채워야 하니까.</p>
+<p>인적성 검사는 다음 주 일요일이란다. 좋은 소식을 제일 먼저 들은 사람이 나라고, 그렇게 생각하기로 했다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">비 · 기분 좋음</span></div><div class="db">
+<p>서류 합격 1곳. 지원 14곳 중. 수시 채용. 인적성 접수함. 생년 칸 03.</p>
+<p>엄마보다 지은 씨한테 먼저 보냄. 답 없음 3시간. 화면 켬 19번.</p>
+<p>답장 느낌표 6개. 셈.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;좋은 소식은 제일 먼저 떠오른 사람에게 가고 싶어 해.&quot;</p>
+<p class="tease">도윤은 03년생. 지은은 아직 동갑인 줄 안다.</p>
+</section>
+<section class="ch" id="d14"><header class="chh"><span class="num">14일째 (금)</span><h2>내일은 말을 놓자고 할 거다</h2></header>
+<div class="narr"><p>금요일 저녁, 역 앞 광장의 크리스마스트리에 불이 들어왔다. 지은은 사진을 찍고 메시지 창을 열었다가, 사진을 붙이지 않고 닫았다.</p><p>도윤은 그날 뛰지 않았다. 자소서 두 곳을 마감하고 가방을 비우는데, 맨 밑에서 반으로 접힌 종이 한 장이 나왔다. 그는 그것을 펴 보지 않았다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">흐림 · 기분 설렘</span></div><div class="db">
+<p>퇴근길, 역 앞 광장에 크리스마스트리가 켜졌다. 올해 처음으로 트리 사진을 찍었다.</p>
+<p>보내 볼까 하다가 말았다. 내일 편의점에서 보여 주면 되니까. 핑계가 생겼다.</p>
+<p>핑계가 하나 더 있다. 내일은 말을 놓자고 해 볼 거다. 동갑끼리 2주째 &quot;도윤 씨&quot; &quot;지은 씨&quot;는 좀 웃기니까. 거울 보고 &quot;도윤아&quot; 해 봤다. 다시는 안 한다. 거울 속 사람이 나를 너무 한심하게 봤다.</p>
+<p>다꾸에 토끼 귀 안내문 사진이랑 크루 번호표를 나란히 붙였다. 2주 만에 다이어리가 이렇게 시끄러워졌다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">흐림 · 기분 평온</span></div><div class="db">
+<p>러닝 쉼. 자소서 2곳 마감.</p>
+<p>가방에서 접어 둔 안내문 나옴. 도로 넣음.</p>
+<p>내일 알바. 이번 주는 토요일이 멀었음.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;기다리는 내일이 있으면, 오늘 밤은 조금 짧아져.&quot;</p>
+<p class="tease">내일은 첫눈. 준비한 말은 나오지 못한다.</p>
+</section>
+<section class="ch" id="d15"><header class="chh"><span class="num">15일째 (토)</span><h2>첫눈, 따뜻한 캔</h2></header>
+<div class="narr"><p>토요일, 첫눈이 왔다. 편의점 앞 인도에는 오후 내내 빗자루 자국이 났다가 지워졌다. 도윤이 네 번째로 빗자루를 들고 나왔을 때, 지은이 길모퉁이를 돌아 나왔다.</p><p>손님이 나간 뒤 계산대 위에는 캔 하나가 남았다. 도윤은 그것을 따지 않고 한참 두 손으로 감싸고 있었다. 유리문 밖에는 다시 눈이 쌓이고 있었다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">눈 · 기분 설렘</span></div><div class="db">
+<p>첫눈!!! 아침에 커튼 열었다가 소리 질렀다. 올해 첫눈은 토요일이다. 하늘이 일정을 잘 안다.</p>
+<p>오후에 편의점 앞을 지나는데 도윤 씨가 빗자루로 눈을 쓸고 있었다. 코가 빨갰다.</p>
+<p>들어가서 따뜻한 유자차 캔을 두 개 계산하고, 하나는 계산대 위에 두고 나왔다. &quot;그거 도윤 씨 거예요.&quot; 내 캔은 마시기 전에 사진부터 찍어 뒀다. 다꾸용이다. 다꾸용.</p>
+<p>나 오늘 좀 멋있었다. 나가다가 문턱 눈에 미끄러질 뻔한 것만 빼면. 그 바람에 트리 사진도, 말 놓자는 말도 못 꺼냈다. 핑계 둘이 그대로 남았다.</p>
+<p>오늘의 소확행: 첫눈 오는 날 누군가에게 따뜻한 걸 건넨 것.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">눈 · 기분 좋음</span></div><div class="db">
+<p>알바 6시간. 눈 쓸기 4번.</p>
+<p>유자차 캔 받음. 손 녹이는 데 10분. 마시는 데 1분.</p>
+<p>빈 캔 안 버림. 왜인지는 안 적음.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;첫눈 오는 날 받은 따뜻함은 겨울 내내 남아.&quot;</p>
+<p class="tease">내일, 벤치에서 10분. 지은이 준비한 말을 꺼낸다.</p>
+</section>
+<section class="ch" id="d16"><header class="chh"><span class="num">16일째 (일)</span><h2>&quot;…저 스물셋인데요.&quot;</h2></header>
+<div class="narr"><p>일요일 오후, 편의점 앞 벤치 가장자리에는 어제 쓸어 둔 눈이 조금 남아 있었다. 쉬는 시간은 10분이었다. 지은은 트리 사진을 먼저 보여 주고, 하루 묵은 말을 꺼냈다.</p><p>유리문 안에서 점장님이 두 사람을 내다봤다. 웃음소리가 한 번 크게 났고, 그 뒤로는 조용했다. 남은 시간 동안 두 사람은 나란히 앉아 각자 앞을 봤다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑음 · 기분 멍</span></div><div class="db">
+<p>도윤 씨 쉬는 시간 10분, 편의점 앞 벤치. 트리 사진을 보여 주고, 준비한 말을 꺼냈다. &quot;우리 말 놓을까요? 동갑이잖아요.&quot;</p>
+<p>도윤 씨가 굳었다. &quot;…저 스물셋인데요.&quot;</p>
+<p>나는 스물여섯이다. 세 살. 나는 2주 동안 동갑인 줄 알았고, 도윤 씨도 내가 동갑인 줄 알았단다. 5초쯤 아무 말 못 하다가 동시에 웃음이 터졌다. 점장님이 유리문 안에서 쳐다봤다.</p>
+<p>&quot;그럼… 누나네요.&quot; 도윤 씨가 그랬다. 말은 결국 못 놓았다.</p>
+<p>웃긴 했는데, 집에 오는 길엔 &#x27;누나&#x27;가 &#x27;손님&#x27;보다 멀게 들렸다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 멍</span></div><div class="db">
+<p>알바 6시간. 휴게 10분.</p>
+<p>지은 씨 26 · 회사 3년 차. 나 23 · 서류 1곳.</p>
+<p>세 살 차이. 세 살만 차이 나는 건 아님.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;숫자 하나 알게 됐을 뿐이야. 같이 웃은 건 그대로고.&quot;</p>
+<p class="tease">내일, 도윤은 최고 기록을 세운다. 일기 마지막 줄은 세 글자다.</p>
+</section>
+<section class="ch" id="d17"><header class="chh"><span class="num">17일째 (월)</span><h2>속도를 줄이지 않았다</h2></header>
+<div class="narr"><p>월요일 밤, 다리 밑 가로등은 그대로였다. 지은은 늘 걷던 속도로 걸었고, 뒤에서 발소리가 다가왔다. 인사는 있었다. 발소리는 느려지지 않았다.</p><p>지은은 가로등 아래 혼자 서서 발소리가 멀어지는 쪽을 봤다. 그녀는 까닭을 어제 자기가 한 말에서 찾았다. 까닭은 어제 도윤의 일기 마지막 줄에 있었다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">흐림 · 기분 현실</span></div><div class="db">
+<p>출근길에 &#x27;연상&#x27;을 검색할 뻔했다. 안 했다. 정말 안 했다. (한 번 했다.)</p>
+<p>회사 막내가 &quot;선배님&quot; 할 때는 아무렇지 않은데, 어제 그 &#x27;누나&#x27;는 왜 이렇게 계속 생각나지.</p>
+<p>밤 산책. 다리 밑에서 도윤 씨가 왔는데, 오늘은 속도를 줄이지 않았다. 꾸벅 인사만 하고 그대로 지나갔다. 다리 밑에서 그냥 지나간 건 처음이다.</p>
+<p>누나라서 불편해졌나. 스물여섯이 스물셋한테 &quot;동갑이잖아요&quot;라니, 다시 생각해도 민망하다.</p>
+<p>그래도 셀프 토닥. 인사는 했다. 인사는 한 거다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">흐림 · 기분 현실</span></div><div class="db">
+<p>러닝 6km · 29분. 최고 기록.</p>
+<p>안 멈춰서 나온 기록.</p>
+<p>안 기쁨.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;빨리 지나간 발걸음에도, 마음은 천천히 따라와.&quot;</p>
+<p class="tease">내일 점심, 썼다 지운 문자 한 통.</p>
+</section>
+<section class="ch" id="d18"><header class="chh"><span class="num">18일째 (화)</span><h2>자소서 첫 줄</h2></header>
+<div class="narr"><p>화요일 점심, 지은의 메시지 창에서 문장 몇 개가 쓰였다가 지워졌다. 남은 것은 한 줄이었다. 보내고 나서 그녀는 휴대폰을 뒤집어 놓았다. 다시 뒤집는 데는 1분이 걸리지 않았다.</p><p>저녁에는 겨울비가 내렸다. 골목 카페 창가 자리에서 두 사람은 노트북 하나를 사이에 두고 앉았다. 도윤은 지나가는 말로 자기 버릇 하나를 털어놓았다. 지은은 고개만 끄덕였다. 이 겨울, 한쪽만 아는 일이 하나 더 생겼다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">비 · 기분 최고</span></div><div class="db">
+<p>점심에 문자를 썼다 지웠다 하다가 그냥 보냈다. &quot;자소서, 마케터가 봐 줄까요?&quot; 누나 말고, 마케터로. 답이 1분 만에 왔다. &quot;네.&quot;</p>
+<p>퇴근 후 골목 카페. 겨울비가 와서 창가 자리가 더 좋았다. 첫 줄이 &quot;저는 성실한 사람입니다&quot;였다. 마케터 3년 차 눈으로 보면 이건 안 된다. 성실한 사람은 다 자기가 성실하다고 쓴다.</p>
+<p>&quot;6km를 29분에 뛰는 사람&quot;으로 시작해 보자고 했다. 숫자로 말하는 사람이니까, 숫자로 시작하자고. 그랬더니 &quot;일기도 세 줄이에요&quot; 했다. 일기를 쓰는구나. 나도 쓴다는 말은 안 했다. 어제 나온 최고 기록이라길래 축하한다고 했더니 &quot;그건 안 멈춰서…&quot; 하다 말았다.</p>
+<p>받아 적다가 &quot;누… 누나 진짜 일 잘하시네요&quot; 했다. &#x27;누&#x27;에서 한 번 걸리고, 끝까지 말했다. 자소서보다 그게 더 큰 성과였다.</p>
+<p>오늘의 소확행: 내가 하는 일이 누군가에게 쓸모 있었던 것.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">비 · 기분 좋음</span></div><div class="db">
+<p>자소서 첫 줄 바뀜. &quot;저는 6km를 29분에 뜁니다.&quot;</p>
+<p>고친 시간 2시간. 혼자 고친 2주보다 나음.</p>
+<p>&#x27;누나&#x27; 성공. 1회. 카페엔 멈출 다리가 없었음. 내일 멈춤.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;누군가 첫 줄을 함께 읽어 주면, 다음 줄은 쉬워져.&quot;</p>
+<p class="tease">내일은 눈. 도윤은 이번엔 멈춘다.</p>
+</section>
+<section class="ch" id="d19"><header class="chh"><span class="num">19일째 (수)</span><h2>눈 오는 날의 크루</h2></header>
+<div class="narr"><p>수요일 저녁, 하천길에 눈발이 날렸다. 크루는 예정대로 출발했다. 도윤은 이번에는 맨 뒤로 가지 않았다. 먼저 들어와서, 결승점 가로등 아래에서 돌아섰다.</p><p>머리에 눈이 쌓였지만 그는 털지 않았다. 지은이 들어왔을 때, 그녀의 손이 한 번 올라갔다가 주머니로 돌아갔다. 도윤이 그 손을 봤는지는 알 수 없다. 그의 일기에는 기온만 적혀 있다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">눈 · 기분 설렘</span></div><div class="db">
+<p>눈발이 날리는데 크루 러닝은 한단다. 이 사람들 진심이다.</p>
+<p>이번엔 3km 중에 걸은 구간이 두 번으로 줄었다. 지난주엔 다섯 번. 숫자로 쓰니까 도윤 씨 일기 같다. 본 적도 없으면서.</p>
+<p>끝나고 보니 도윤 씨가 결승점 가로등 아래서 기다리고 있었다. 머리에 눈이 하얗게 쌓여 있었다.</p>
+<p>털어 주려다 손이 멈췄다. 대신 &quot;찹쌀떡 같아요&quot; 했다. 손은 주머니에 도로 넣었다.</p>
+<p>오늘의 소확행: 누군가 결승점에서 기다려 준 것.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">눈 · 기분 최고</span></div><div class="db">
+<p>크루 러닝 3km. 지은 씨 23분. 지난주보다 1분 빠름.</p>
+<p>결승점에서 멈춤. 대기 4분. 눈 맞음.</p>
+<p>영하 3도. 체감은 모름.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;기다려 준 4분이, 달린 3km보다 길게 남을지도 몰라.&quot;</p>
+<p class="tease">내일 아침 7시 반, 문자 한 통.</p>
+</section>
+<section class="ch" id="d20"><header class="chh"><span class="num">20일째 (목)</span><h2>이브에 대타를 서기로 했다</h2></header>
+<div class="narr"><p>목요일 아침 7시 반, 지은은 지하철 손잡이를 잡은 채 문자를 읽었다. 그 문자가 오기 전에 도윤은 점장님과 달력을 사이에 두고 거래를 했다. 점장님은 끝에 하나를 더 물었고, 대답을 듣지 못하고도 들은 사람처럼 웃었다.</p><p>그날 지은의 카피는 세 번째로 돌아왔다. 퇴근길 지하철에서 그녀는 형용사를 지우고 숫자를 넣었다. 누구한테 배운 방식인지는 적지 않았다. 도윤이 점장님에게 대답하지 않은 것도 이름 하나였다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">흐림 · 기분 피곤</span></div><div class="db">
+<p>아침 7시 반에 문자. &quot;일요일 알바 뺐어요. 대신 크리스마스이브에 대타요.&quot;</p>
+<p>인적성 검사가 이번 주 일요일인데 그날이 알바하는 날이라, 점장님이 대신 서 주시고 도윤 씨는 이브를 내놓았단다. 거래 조건이 너무 세다. 내가 협상했으면 반나절로 깎았다.</p>
+<p>크리스마스이브에 알바라니. 근데 그 편의점이 우리 동네잖아. …아무것도 계획하지 않았다. 아직은.</p>
+<p>회사에선 연말 캠페인 카피가 세 번째 반려됐다. &quot;감성은 알겠는데 근거가 없다&quot;고. 퇴근길 지하철에서 숫자로 다시 썼다. 누구한테 배웠는지는 안 적는다.</p>
+<p>세 번 반려된 날인데, 아침 문자 하나로 버틴 하루.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">흐림 · 기분 설렘</span></div><div class="db">
+<p>인적성 이번 주 일요일. 알바 날과 겹침.</p>
+<p>점장님과 거래. 일요일 대신 크리스마스이브 대타. 손해인지 아닌지 아직 모름.</p>
+<p>점장님이 &quot;이브에 누구 오냐&quot; 물음. 대답 안 함. 점장님 웃음.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;바꾼 하루가 어떤 하루가 될지는, 그날이 알려 줄 거야.&quot;</p>
+<p class="tease">내일, 지은은 케이크를 예약한다. 그리고 공지가 하나 뜬다.</p>
+</section>
+<section class="ch" id="d21"><header class="chh"><span class="num">21일째 (금)</span><h2>케이크 두 조각을 예약했다</h2></header>
+<div class="narr"><p>금요일 점심, 회사 앞 케이크 가게 진열장 앞에서 지은은 손가락 두 개를 폈다. 예약 쪽지를 지갑에 넣고 자리로 돌아오니, 팀 단톡방 맨 위에 공지 하나가 고정되어 있었다.</p><p>그날 밤 도윤은 일기 앱을 열어 놓고 오래 앉아 있었다. 3주 동안 하루도 빠지지 않던 숫자가 그날은 나오지 않았다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑음 · 기분 설렘</span></div><div class="db">
+<p>점심시간에 회사 앞 케이크 가게에 들러 조각 케이크를 예약했다. 이브 저녁 6시에 찾는 걸로. 딸기 하나, 초코 하나.</p>
+<p>사장님이 &quot;두 분이 드세요?&quot; 했다. &quot;…네, 뭐.&quot; 뭐가 &#x27;뭐&#x27;인지는 나도 모른다.</p>
+<p>왜 두 개인지는 안 적는다. 일기에도 안 적는 건 처음이다.</p>
+<p>그런데 자리에 돌아오니 팀 단톡에 공지가 떠 있었다. &quot;팀 송년 회식 — 이브 저녁 7시. 전원 참석.&quot; 케이크는 6시에 찾기로 했는데.</p>
+<p>일요일 아침 응원 문자는 일요일 아침의 나에게 맡긴다. 이브는 이브의 나에게.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 설렘</span></div><div class="db">
+<p>떨림.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;적지 않은 까닭도, 일기는 다 알고 있어.&quot;</p>
+<p class="tease">케이크는 6시, 회식은 7시. 지은은 이브에 갈 수 있을까.</p>
+</section>
+<section class="ch" id="d22"><header class="chh"><span class="num">22일째 (토)</span><h2>찹쌀떡 두 개</h2></header>
+<div class="narr"><p>시험 전날인 토요일, 편의점 계산대 아래에는 문제집이 펼쳐져 있었다. 도윤은 문 종이 울릴 때마다 그것을 발로 살짝 밀어 넣었다. 지은이 들고 온 봉투를 열어 보고 그는 잠깐 웃었다. 사흘 전 눈 오는 밤에 들은 말이 있었다.</p><p>지은은 그날 문장 하나를 꺼내려다 도로 삼켰다. 숫자 하나가 든 문장이었다. 계산대 아래에서는 문제집 넘어가는 소리만 났다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑음 · 기분 좋음</span></div><div class="db">
+<p>시험 전날이라 찹쌀떡을 사 들고 편의점에 갔다. 편의점에 편의점 밖 음식을 들고 가도 되나 싶었지만.</p>
+<p>도윤 씨는 손님 없는 틈틈이 계산대 아래 문제집을 보고 있었다. 찹쌀떡을 건네니 &quot;붙으라고요?&quot; 했다. &quot;딱 붙으라고요.&quot;</p>
+<p>내가 한 말인데 내가 웃겼다.</p>
+<p>&quot;나도 신입 때 일곱 번…&quot;까지 말하려다 삼켰다. 시험 전날 할 얘기가 아니다. 사실은 누구한테도 한 적 없는 얘기다.</p>
+<p>노을 지는 길로 집에 오면서 혼자 또 웃었다. 내일 아침 문자는 아직 한 글자도 못 썼다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 배부름</span></div><div class="db">
+<p>알바 6시간. 문제집 2회분. 정답률 71 → 78%.</p>
+<p>찹쌀떡 2개 받음. 수요일엔 나보고 찹쌀떡 같다고 함. 하나는 남기려다 실패.</p>
+<p>딱 붙으라고 함. 붙어야 함.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;딱 붙으라고 건넨 마음은, 시험지보다 오래 붙어 있어.&quot;</p>
+<p class="tease">일곱 번 고쳐 쓰고, 여덟 번째를 보냈다.</p>
+</section>
+<section class="ch" id="d23"><header class="chh"><span class="num">23일째 (일)</span><h2>문자 한 줄</h2></header>
+<div class="narr"><p>일요일 새벽 6시, 골목에서 지은의 방에만 불이 켜져 있었다. 메시지 창에 문장이 쓰였다가 지워지기를 되풀이했다. 7시에 한 줄이 나갔다.</p><p>도윤은 휴대폰을 끄고 시험장에 세 시간을 앉아 있었다. 오후에 문자가 한 번 오갔고, 두 사람 다 같은 낱말을 썼다. 그 낱말 뒤에 올 말은 어느 쪽에서도 나오지 않았다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑음 · 기분 설렘</span></div><div class="db">
+<p>6시에 일어나서 응원 문자를 썼다. &quot;화이팅!&quot;은 너무 가볍고, &quot;잘될 거예요&quot;는 너무 무겁고. 일곱 번 고쳐 썼다. 마케터 3년 차가 카피 한 줄에 이렇게 쩔쩔맨 건 처음이다.</p>
+<p>7시. 결국 보낸 건 일곱 개 중 하나도 아니었다. &quot;도윤 씨, 아는 문제만 나오게 빌어 둘게요.&quot; 카피는 원래 이렇게 나온다.</p>
+<p>오후 내내 폰을 봤다. 4시 12분에 문자가 왔다. &quot;아는 문제 많이 나왔어요. 결과는 크리스마스이브에 나온대요.&quot;</p>
+<p>이브다. 빌어 둘 게 하나 더 생겼다. 그런데 이브 저녁 7시엔 회식이 있다.</p>
+<p>&quot;이브에 갈게요&quot;는 안 보냈다. 못 지킬지도 모르는 약속은 안 하는 게 3년 차의 버릇이다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 평온</span></div><div class="db">
+<p>인적성 3시간. 수리 2문제 못 풂.</p>
+<p>시험 중 아침 7시 문자 생각 4번. 두 숫자 관계는 모름.</p>
+<p>결과는 크리스마스이브. 이브에 오냐고는 안 물어봄. 물으면 부담.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;짧은 응원일수록 오래 곁에 있어.&quot;</p>
+<p class="tease">지은은 약속하지 않았다. 도윤은 묻지 않았다. 결과는 이브에 온다.</p>
+</section>
+<section class="ch" id="d24"><header class="chh"><span class="num">24일째 (목)</span><h2>크리스마스이브, 안 연 메일</h2></header>
+<div class="narr"><p>전편 — 저녁 6시 2분</p><p>크리스마스이브, 동네에 눈이 내렸다. 편의점 문 종은 오후부터 쉬지 않고 울렸다. 도윤은 산타 모자를 쓴 채 계산대에 서서, 종이 울릴 때마다 고개를 들었다.</p><p>저녁 6시 2분, 계산대 위 휴대폰이 한 번 떨렸다. 도윤은 화면에 뜬 제목을 보고 휴대폰을 엎어 놓았다. 같은 시각 지은은 케이크 상자를 들고 회식 장소로 걷고 있었다. 이브에 편의점에 가겠다고 한 사람은 없었다. 오느냐고 물은 사람도 없었다.</p></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">눈 · 기분 최고</span></div><div class="db">
+<p>대타 7시간. 산타 모자. 점장님 지시. 문 종 141번. 볼 때마다 아님.</p>
+<p>결과 메일 6시 2분 도착. 안 엶.</p>
+</div></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">눈 · 기분 설렘</span></div><div class="db">
+<p>화이트 크리스마스이브! 6시에 예약해 둔 조각 케이크를 찾아서, 상자를 든 채로 7시 회식에 갔다. 딸기 하나, 초코 하나. 상자는 회식 내내 내 무릎 위에 있었다.</p>
+<p>건배할 때 팀장님이 내 카피를 읽었다. 세 번 반려됐던 그 카피, 숫자로 다시 쓴 그 줄이다. 박수까지 받았는데 눈은 자꾸 시계로 갔다.</p>
+<p>팀장님이 2차를 잡았다. &quot;케이크가 녹아서요&quot; 했다. 겨울이다. 케이크는 안 녹는다.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;기다리기로 한 마음은, 시계보다 천천히 가.&quot;</p>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">(이어서)</span></div><div class="db">
+<p>그래서 다시 말했다. 입사 3년 만에 처음으로. &quot;선약이 있어서요.&quot; 선약은 없다. 약속한 적이 없으니까.</p>
+<p>9시 40분, 편의점. 도윤 씨가 산타 모자를 쓰고 있었다. 점장님이 씌웠단다. 너무 안 어울려서 너무 어울렸다.</p>
+<p>케이크 상자를 올려놓는데 도윤 씨가 계산대 위 폰을 내 쪽으로 돌렸다. 아직 안 연 결과 메일이었다. 방금 왔나 보다. &quot;누나, 같이 봐 줘요.&quot;</p>
+<p>합격. 면접은 1월 둘째 주. 계산대 너머로 손을 내밀 뻔했다. 케이크 상자를 대신 내밀었다.</p>
+<p>딸기를 주고 초코를 들고 나왔다. 사실 나 딸기를 더 좋아한다. 이건 일기에만.</p>
+<p>오늘의 소확행: 누군가의 &#x27;합격&#x27; 두 글자를 같이 본 것.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">(이어서)</span></div><div class="db">
+<p>…안 엶. 3시간 38분.</p>
+<p>9시 40분 누나 옴. 같이 엶. 합격. 면접 1월 둘째 주.</p>
+<p>딸기 케이크 받음. 누나 눈은 딸기 쪽이었음. 이브 대타. 손해 아님.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;케이크보다 달콤한 건, 나눠 준 쪽을 기억하는 마음이야.&quot;</p>
+<p class="tease">메일은 왔다. 도윤은 열지 않는다. 지은은 아직 회식 자리다.</p>
+<p class="tease">후편 — 밤 9시 40분</p>
+<p class="tease">회식 자리에서는 2차 장소를 정하느라 휴대폰 지도가 이 손에서 저 손으로 넘어갔다. 지은은 무릎 위 상자의 리본을 한 번 고쳐 묶었다. 창밖에는 아직 눈이 내렸다.</p>
+<p class="tease">편의점 계산대 위 휴대폰은 엎어진 그대로였다. 9시 40분, 문 종이 울렸다. 도윤은 이번에도 고개를 들었다.</p>
+<p class="tease">내일, 둘은 만나지 않는다. 그런데 같은 것을 꺼내 본다.</p>
+</section>
+<section class="ch" id="d25"><header class="chh"><span class="num">25일째 (금)</span><h2>각자의 크리스마스</h2></header>
+<div class="narr"><p>크리스마스 오후, 지은은 동네 카페 창가에서 다이어리를 첫 장부터 넘겼다. 라떼 얼룩이 번진 쪽에서 손이 오래 머물렀다. 펜을 들었다가, 문장 하나를 끝내지 못하고 내려놓았다.</p><p>같은 날 도윤은 혼자 눈길을 뛰었다. 다리 밑 가로등 아래에는 아무도 없었다. 집에 돌아온 그는 가방 맨 밑에서 접어 둔 종이를 꺼냈다. 접은 뒤로 한 번도 펴지 않은 종이였다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">눈 · 기분 평온</span></div><div class="db">
+<p>크리스마스. 엄마랑 영상통화 하고, 오후엔 동네 카페 창가에서 다이어리를 처음부터 넘겨 봤다.</p>
+<p>텀블러 샌 날, 토끼 귀 안내문 사진, 붕어빵 봉투, 크루 번호표, 유자차 캔 사진. 이번 겨울이 한 사람 이야기로 꽉 찼다.</p>
+<p>텀블러 샌 날의 나는 고맙다는 말을 세 번 하고 민망해했는데. 오늘의 나는</p>
+<p>&nbsp;</p>
+<p>그 안내문 진짜 종이는 어디 갔을까. 버렸겠지. 사진이라도 찍어 두길 잘했다.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">눈 · 기분 멍</span></div><div class="db">
+<p>러닝 8km. 눈길. 혼자. 다리 밑에서 속도 줄임. 아무도 없는데 습관 됨.</p>
+<p>책상 위 빈 유자차 캔 아직 있음. 옆에 접어 둔 안내문 펴 놓음.</p>
+<p>토끼 귀 여전히 김.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;혼자 보낸 하루에도, 누군가 다녀간 자리는 남아.&quot;</p>
+<p class="tease">내일, 도윤은 아홉 번 연습한 말을 한다.</p>
+</section>
+<section class="ch" id="d26"><header class="chh"><span class="num">26일째 (토)</span><h2>같은 마지막 줄</h2></header>
+<div class="narr"><p>크리스마스 다음 날 아침, 크루의 송년 러닝이 있었다. 도윤은 먼저 들어와 결승점에 서 있었다. 이번에도 기다리는 쪽이었다. 지은은 들어오자마자 숨도 고르기 전에 기록부터 내밀었다.</p><p>집으로 가는 길에 도윤은 문장 하나를 꺼냈다. 중간에 두 번 끊겼다. 그날 밤 두 방의 불은 비슷한 시각에 꺼졌고, 한쪽은 새벽 한 시가 넘어 다시 켜졌다. 지은은 도윤의 세 줄이 궁금하다. 도윤은 지은도 일기를 쓴다는 것을 아직 모른다.</p></div>
+<div class="diary jieun"><div class="dh"><span class="who">〈지은의 일기〉</span><span class="meta">맑음 · 기분 설렘</span></div><div class="db">
+<p>크리스마스 다음 날 아침, 크루 송년 러닝. 3km를 처음으로 한 번도 안 걷고 뛰었다!!!</p>
+<p>도윤 씨는 진작 들어와서 결승점에서 기다리고 있었다. 나란히 들어온 건 아니다. 그건 아직 내 속도가 아니다. 기록을 보여 줬다. 21분 48초. 크루 사람들이 박수를 쳐 줬다.</p>
+<p>집에 가는 길에 도윤 씨가 &quot;다음 주 토요일, 새해 첫 러닝 끝나고… 알바 가기 전에, 밥 먹을래요?&quot; 했다. 처음으로 편의점도 크루도 아닌 약속.</p>
+<p>&quot;좋아요&quot; 하고 3초 뒤에 &quot;누나가 살게요&quot; 했다. 그건 좀 아쉬운 대사였다. 그래도 좋다.</p>
+<p>도윤 씨의 세 줄에 오늘은 뭐라고 적혔을까. 물어보면 반칙이겠지.</p>
+<p>다음 주 토요일, 러닝 끝나고.</p>
+</div></div>
+<div class="diary doyun"><div class="dh"><span class="who">〈도윤의 일기〉</span><span class="meta">맑음 · 기분 설렘</span></div><div class="db">
+<p>크루 러닝 3km. 누나 첫 무정지 완주. 21분 48초.</p>
+<p>밥 먹자고 말함. 연습 9번. 실전 1번.</p>
+<p>다음 주 토요일, 러닝 끝나고.</p>
+<p>(01:07 덧붙임) 면접 1월 둘째 주. 붙으면 말할 게 하나 더 있음.</p>
+</div></div>
+<p class="mochi"><span>모찌두부 한마디</span>&quot;같은 줄을 쓴 두 일기는, 같은 날을 기다리고 있어.&quot;</p>
+<p class="tease">붙으면 하려던 말. 면접은 1월 둘째 주. 그리고 서로 읽은 적 없는 두 일기.</p>
+</section>
+<section class="ch" id="d27"><header class="chh"><span class="num">시즌 2 예고</span><h2></h2></header>
+<div class="narr"><p>1월, 도윤은 면접장에 들어가고 지은은 새해 첫 카피를 쓴다. 토요일 러닝이 끝나면 두 사람은 처음으로 편의점도 크루도 아닌 자리에 마주 앉는다. 도윤이 새벽에 덧붙인 &#x27;말할 것 하나&#x27;는 면접 결과가 나오는 날까지 기다려야 한다. 그리고 이 겨울 각자의 방에서 쓰인 일기 두 권이 있다. 지은은 도윤이 세 줄 일기를 쓴다는 것을 알고, 도윤은 지은이 쓴다는 것을 모른다. 서로 읽은 적 없는 그 일기들이 언제, 누구 손에서 먼저 펼쳐질까. 시즌 2는 눈이 녹는 데서 시작해 봄까지 간다.</p></div>
+</section>
+<p class="end">이 이야기는 픽션입니다 · 두 사람의 일기는 손쉬운일기(FeelDiary)로 썼어요</p>
+</article>
+
+</body></html>
