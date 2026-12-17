@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>FeelDiary Pro</title>
+<meta property="og:title" content="FeelDiary: Daily Journal">
+<meta property="og:image" content="https://kys6960.github.io/FeelDiary/img/icon.png">
+<link rel="icon" href="../favicon.png">
+<!-- tools/make_free_page.py 가 만든다 — 여기서 고치지 않는다 -->
+<style>
+:root { --bg: #fff6f0; --card: #fff; --ink: #3a2c3e; --sub: #78627a; --pink: #d95f82; --line: #f0dfe2; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1b1a2c; --card: #28273d; --ink: #f4eef6; --sub: #b9aec2; --line: #3a3850; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.55 system-ui, -apple-system, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", sans-serif; overflow-wrap: anywhere; }
+main { max-width: 440px; margin: 0 auto; padding: 36px 20px calc(36px + env(safe-area-inset-bottom, 0px)); text-align: center; }
+.icon { width: 84px; height: 84px; border-radius: 20px; display: block; margin: 0 auto 8px; }
+.name { font-weight: 600; margin: 0 0 18px; }
+.until { display: inline-block; background: var(--pink); color: #fff; border-radius: 99px; padding: 5px 18px; font-weight: 700; }
+h1 { font-size: clamp(2rem, 10vw, 2.7rem); line-height: 1.2; margin: 14px 0 26px; white-space: pre-line; text-wrap: balance; }
+a.step { display: flex; align-items: center; gap: 14px; text-align: start; text-decoration: none; border-radius: 20px; padding: 16px 18px; margin: 0 0 12px; background: var(--card); color: var(--ink); border: 2px solid var(--line); font-weight: 700; font-size: 1.08rem; min-height: 76px; }
+a.step.hot { background: var(--pink); border-color: var(--pink); color: #fff; }
+a.step:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.n { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: #ffe0e8; color: #b93e63; }
+.hot .n { background: #fff; }
+small { display: block; font-weight: 500; font-size: .86rem; }
+.note { white-space: pre-line; color: var(--sub); font-size: .92rem; margin: 10px 0 0; }
+select { margin-top: 28px; font: inherit; font-size: .95rem; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+<img class="icon" src="../img/icon.png" alt="" width="84" height="84">
+<p class="name" id="name">FeelDiary</p>
+<span class="until" id="until"></span>
+<h1 id="title"></h1>
+<a class="step" href="https://apps.apple.com/app/id6830363020"><span class="n">1</span><span id="app"></span></a>
+<a class="step hot" id="codeLink" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6830363020&amp;code=FEELFREE"><span class="n">2</span><span><span id="code"></span><small id="then"></small></span></a>
+<p class="note" id="ios"></p>
+<p class="note" id="hint"></p>
+<select id="lang" aria-label="Language"></select>
+</main>
+<script>
+const T = {"ko": {"title": "Pro\n평생 무료", "until": "12월 31일까지", "app": "앱 설치 (무료)", "code": "무료 코드로 Pro 열기", "ios": "아이폰 전용 · 구독 아님\n준비한 코드가 다 나가면 일찍 끝날 수 있어요", "then": "앱을 설치한 다음에 눌러 주세요", "hint": "안 열리면 단추를 길게 눌러 Safari로 열어 보세요", "ended": "무료 나눔은 12월 31일에 끝났어요"}, "en": {"title": "Pro free\nfor life", "until": "Until December 31", "app": "Install the app (free)", "code": "Unlock Pro with the free code", "ios": "iPhone only · Not a subscription\nMay end early if the codes run out", "then": "Tap this after installing the app", "hint": "Not opening? Long-press the button and open it in Safari", "ended": "The free offer ended on December 31"}, "ja": {"title": "Proが\nずっと無料", "until": "12月31日までの受け取りで", "app": "アプリを入れる（無料）", "code": "無料コードでProを解放", "ios": "iPhone専用・サブスクではありません\nコードがなくなり次第、早めに終了することがあります", "then": "アプリを入れてからタップしてください", "hint": "開かないときは、ボタンを長押しして Safari で開いてください", "ended": "無料配布は12月31日に終了しました"}, "zh": {"title": "Pro\n终身免费", "until": "12月31日截止", "app": "安装 App（免费）", "code": "用免费兑换码解锁 Pro", "ios": "仅限 iPhone · 无需订阅\n兑换码领完可能提前结束", "then": "安装好 App 之后再点", "hint": "打不开的话，长按按钮，用 Safari 打开", "ended": "免费领取已于12月31日结束"}, "zh_Hant": {"title": "Pro\n終身免費", "until": "只到12月31日", "app": "安裝 App（免費）", "code": "用免費兌換碼解鎖 Pro", "ios": "僅限 iPhone · 不用訂閱\n兌換碼領完可能提前結束", "then": "裝好 App 之後再點", "hint": "打不開的話，長按按鈕，用 Safari 開啟", "ended": "免費領取已於 12 月 31 日結束"}, "de": {"title": "Pro für immer\ngratis", "until": "Bis 31. Dezember", "app": "App installieren (gratis)", "code": "Mit Gratis-Code freischalten", "ios": "Nur für iPhone · Kein Abo\nEndet früher, falls die Codes vergriffen sind", "then": "Erst antippen, wenn die App installiert ist", "hint": "Öffnet sich nicht? Lange auf den Button drücken und in Safari öffnen", "ended": "Die Gratis-Aktion ist am 31. Dezember zu Ende gegangen"}, "es": {"title": "Pro gratis\npara siempre", "until": "Hasta el 31 de diciembre", "app": "Instala la app (gratis)", "code": "Activa Pro con el código gratis", "ios": "Solo iPhone · Sin suscripción\nPuede terminar antes si se agotan los códigos", "then": "Tócalo después de instalar la app", "hint": "¿No abre? Mantén presionado el botón y ábrelo en Safari", "ended": "La oferta gratis terminó el 31 de diciembre"}, "fr": {"title": "Pro gratuit\nà vie", "until": "Jusqu'au 31 décembre", "app": "Installe l'appli (gratuit)", "code": "Active Pro avec le code gratuit", "ios": "iPhone uniquement · Sans abonnement\nPeut s'arrêter plus tôt s'il n'y a plus de codes", "then": "À ouvrir une fois l'appli installée", "hint": "Ça ne s'ouvre pas ? Appuie longuement sur le bouton et ouvre-le dans Safari", "ended": "L'offre gratuite s'est terminée le 31 décembre"}, "it": {"title": "Pro gratis\nper sempre", "until": "Fino al 31 dicembre", "app": "Installa l'app (gratis)", "code": "Sblocca Pro con il codice gratis", "ios": "Solo iPhone · Nessun abbonamento\nPuò finire prima se i codici si esauriscono", "then": "Toccalo dopo aver installato l'app", "hint": "Non si apre? Tieni premuto il pulsante e aprilo in Safari", "ended": "L'offerta gratuita è finita il 31 dicembre"}, "nl": {"title": "Pro voor altijd\ngratis", "until": "T/m 31 december", "app": "Installeer de app (gratis)", "code": "Ontgrendel Pro met gratis code", "ios": "Alleen voor iPhone · Geen abonnement\nStopt eerder als de codes op zijn", "then": "Tik hierop nadat je de app hebt geïnstalleerd", "hint": "Werkt het niet? Houd de knop ingedrukt en open hem in Safari", "ended": "De gratis actie is op 31 december afgelopen"}, "pl": {"title": "Pro za darmo\nna zawsze", "until": "Do 31 grudnia", "app": "Zainstaluj apkę (za darmo)", "code": "Odblokuj Pro darmowym kodem", "ios": "Tylko iPhone · Bez subskrypcji\nMoże skończyć się wcześniej, jeśli zabraknie kodów", "then": "Kliknij po zainstalowaniu apki", "hint": "Nie otwiera się? Przytrzymaj przycisk i otwórz w Safari", "ended": "Darmowa oferta skończyła się 31 grudnia"}, "pt": {"title": "Pro grátis\npra sempre", "until": "Até 31 de dezembro", "app": "Instale o app (grátis)", "code": "Libere o Pro com código grátis", "ios": "Só iPhone · Sem assinatura\nPode acabar antes se os códigos esgotarem", "then": "Toque depois de instalar o app", "hint": "Não abriu? Segure o botão e abra no Safari", "ended": "A oferta grátis terminou em 31 de dezembro"}, "ru": {"title": "Pro бесплатно\nнавсегда", "until": "До 31 декабря", "app": "Скачай приложение (бесплатно)", "code": "Активируй Pro бесплатным кодом", "ios": "Только для iPhone · Без подписки\nМожет закончиться раньше, если коды разберут", "then": "Нажми после установки приложения", "hint": "Не открывается? Удерживай кнопку и открой в Safari", "ended": "Бесплатная акция закончилась 31 декабря"}, "tr": {"title": "Pro ömür boyu\nücretsiz", "until": "31 Aralık'a kadar", "app": "Uygulamayı indir (ücretsiz)", "code": "Ücretsiz kodla Pro'yu aç", "ios": "Sadece iPhone · Abonelik yok\nKodlar biterse daha erken sona erebilir", "then": "Uygulamayı indirdikten sonra dokun", "hint": "Açılmıyor mu? Düğmeye basılı tut ve Safari'de aç", "ended": "Ücretsiz teklif 31 Aralık'ta sona erdi"}, "id": {"title": "Pro gratis\nselamanya", "until": "Sampai 31 Desember", "app": "Pasang aplikasinya (gratis)", "code": "Aktifkan Pro pakai kode gratis", "ios": "Khusus iPhone · Tanpa langganan\nBisa berakhir lebih cepat kalau kodenya habis", "then": "Klik setelah aplikasinya terpasang", "hint": "Nggak kebuka? Tekan lama tombolnya, lalu buka di Safari", "ended": "Promo gratisnya sudah berakhir 31 Desember"}, "vi": {"title": "Pro miễn phí\ntrọn đời", "until": "Đến hết 31/12", "app": "Cài app (miễn phí)", "code": "Mở Pro bằng mã miễn phí", "ios": "Chỉ iPhone · Không phí hằng tháng\nCó thể kết thúc sớm nếu hết mã", "then": "Bấm sau khi đã cài app", "hint": "Không mở được? Nhấn giữ nút rồi mở bằng Safari", "ended": "Ưu đãi miễn phí đã kết thúc ngày 31/12"}, "th": {"title": "Pro ฟรี\nตลอดชีพ", "until": "ถึง 31 ธันวาคมนี้", "app": "ติดตั้งแอป (ฟรี)", "code": "ปลดล็อก Pro ด้วยโค้ดฟรี", "ios": "เฉพาะ iPhone · ไม่ต้องสมัครรายเดือน\nอาจหมดก่อนกำหนดหากโค้ดหมด", "then": "แตะหลังจากติดตั้งแอปแล้ว", "hint": "เปิดไม่ได้? กดค้างที่ปุ่มแล้วเปิดใน Safari", "ended": "หมดเขตรับฟรีไปแล้วเมื่อ 31 ธันวาคม"}, "hi": {"title": "Pro हमेशा\nके लिए फ़्री", "until": "31 दिसंबर तक", "app": "ऐप इंस्टॉल करें (फ़्री)", "code": "फ़्री कोड से Pro अनलॉक करें", "ios": "सिर्फ़ iPhone · कोई सब्सक्रिप्शन नहीं\nकोड ख़त्म होने पर ऑफ़र पहले भी बंद हो सकता है", "then": "ऐप इंस्टॉल करने के बाद दबाएँ", "hint": "नहीं खुल रहा? बटन को देर तक दबाकर Safari में खोलें", "ended": "फ़्री ऑफ़र 31 दिसंबर को ख़त्म हो गया"}};
+const NAMES = {"ko": "한국어", "en": "English", "ja": "日本語", "zh": "简体中文", "zh_Hant": "繁體中文", "de": "Deutsch", "es": "Español", "fr": "Français", "it": "Italiano", "nl": "Nederlands", "pl": "Polski", "pt": "Português", "ru": "Русский", "tr": "Türkçe", "id": "Indonesia", "vi": "Tiếng Việt", "th": "ไทย", "hi": "हिन्दी"};
+const over = Date.now() >= Date.parse('2027-01-01T17:00:00+09:00');
+const $ = id => document.getElementById(id);
+function pick() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (T[h]) return h;
+  for (const n of (navigator.languages || [navigator.language || 'en'])) {
+    const l = n.toLowerCase();
+    if (l.startsWith('zh')) return /hant|tw|hk|mo/.test(l) ? 'zh_Hant' : 'zh';
+    const b = l.split('-')[0] === 'in' ? 'id' : l.split('-')[0];
+    if (T[b]) return b;
+  }
+  return 'en';
+}
+function show(l) {
+  const t = T[l];
+  document.documentElement.lang = { zh: 'zh-Hans', zh_Hant: 'zh-Hant' }[l] || l;
+  $('name').textContent = l === 'ko' ? '손쉬운일기 (FeelDiary)' : 'FeelDiary';
+  for (const k of ['until', 'app', 'code', 'then', 'ios', 'hint']) $(k).textContent = t[k];
+  $('title').textContent = over ? t.ended : t.title;
+  for (const k of ['until', 'codeLink', 'ios', 'hint']) $(k).hidden = over;
+  $('lang').value = l;
+}
+for (const l in NAMES) $('lang').add(new Option(NAMES[l], l));
+$('lang').onchange = e => { location.hash = e.target.value; };
+addEventListener('hashchange', () => show(pick()));
+show(pick());
+</script>
+</body>
+</html>
