@@ -10,12 +10,21 @@
 <link rel="icon" href="../favicon.png">
 <!-- tools/make_free_page.py 가 만든다 — 여기서 고치지 않는다 -->
 <style>
-:root { --bg: #fff6f0; --card: #fff; --ink: #3a2c3e; --sub: #78627a; --pink: #d95f82; --line: #f0dfe2; }
-@media (prefers-color-scheme: dark) { :root { --bg: #1b1a2c; --card: #28273d; --ink: #f4eef6; --sub: #b9aec2; --line: #3a3850; } }
+:root { --bg: #fff6f0; --card: #fff; --ink: #3a2c3e; --sub: #78627a; --pink: #d95f82; --line: #f3dfe4; color-scheme: light; }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.55 system-ui, -apple-system, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", sans-serif; overflow-wrap: anywhere; }
+body { margin: 0; background: radial-gradient(circle at 12% 6%, #ffe3ea 0 90px, transparent 91px), radial-gradient(circle at 92% 22%, #fff0c9 0 70px, transparent 71px), radial-gradient(circle at 6% 62%, #e9e4fb 0 80px, transparent 81px), linear-gradient(#fff6f0, #fdeee8); background-color: var(--bg); color: var(--ink); font: 400 17px/1.55 system-ui, -apple-system, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", sans-serif; overflow-wrap: anywhere; }
 main { max-width: 440px; margin: 0 auto; padding: 36px 20px calc(36px + env(safe-area-inset-bottom, 0px)); text-align: center; }
-.icon { width: 84px; height: 84px; border-radius: 20px; display: block; margin: 0 auto 8px; }
+.hero { display: flex; align-items: flex-end; justify-content: center; gap: 6px; margin: 0 0 8px; }
+.hero .duo { width: 132px; height: auto; margin-bottom: -6px; animation: bob 3s ease-in-out infinite; }
+.icon { width: 72px; height: 72px; border-radius: 18px; display: block; box-shadow: 0 6px 16px #d95f8233; }
+@keyframes bob { 50% { transform: translateY(-5px) rotate(-2deg); } }
+@media (prefers-reduced-motion: reduce) { .hero .duo, .peek { animation: none; } }
+.card { background: #fffdfb; border: 2px solid var(--line); border-radius: 28px; padding: 20px 16px 18px; box-shadow: 0 10px 30px #d95f8218; position: relative; }
+.card::before, .card::after { content: "✦"; position: absolute; color: #f2b84b; font-size: 1.2rem; }
+.card::before { top: 12px; left: 16px; }
+.card::after { top: 40px; right: 18px; color: #e7a3b8; font-size: .9rem; }
+.sample { display: block; width: 62%; height: auto; margin: 26px auto 6px; border-radius: 14px; border: 8px solid #fff; box-shadow: 0 10px 26px #3a2c3e26; transform: rotate(-2.5deg); }
+.peek { display: block; width: 92px; height: auto; margin: 4px 14px -30px auto; position: relative; z-index: 1; animation: bob 3.6s ease-in-out infinite; }
 .name { font-weight: 600; margin: 0 0 4px; }
 .about { color: var(--sub); font-size: .95rem; margin: 0 0 18px; text-wrap: balance; }
 .safe { list-style: none; margin: 22px 0 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); text-align: start; font-size: .9rem; color: var(--sub); }
@@ -41,9 +50,10 @@ select { margin-top: 28px; font: inherit; font-size: .95rem; padding: 8px 12px; 
 </head>
 <body>
 <main>
-<img class="icon" src="../img/icon.png" alt="" width="84" height="84">
+<div class="hero"><img class="icon" src="../img/icon.png" alt="" width="72" height="72"><img class="duo" src="duo.png" alt="Mochi &amp; Dubu" width="320" height="214"></div>
 <p class="name" id="name">FeelDiary</p>
 <p class="about" id="about"></p>
+<div class="card">
 <p class="launch" id="launch"></p>
 <span class="until" id="until"></span>
 <h1 id="title"></h1>
@@ -52,6 +62,9 @@ select { margin-top: 28px; font: inherit; font-size: .95rem; padding: 8px 12px; 
 <a class="step hot" id="codeLink" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6830363020&amp;code=FEELFREE"><span class="n">2</span><span><span id="code"></span><small id="then"></small></span></a>
 <p class="note" id="ios"></p>
 <p class="note" id="hint"></p>
+</div>
+<img class="sample" id="sample" src="../img/en/day.webp" alt="" width="760" height="1074" loading="lazy">
+<img class="peek" src="mochi.png" alt="" width="320" height="315" loading="lazy">
 <ul class="safe" aria-label="Safety"><li id="safe1"></li><li id="safe2"></li><li id="safe3"></li></ul>
 <p class="note"><a id="more" href="../"></a> · © FeelDiary</p>
 <select id="lang" aria-label="Language"></select>
@@ -79,6 +92,7 @@ function show(l) {
   for (const k of ['until', 'app', 'code', 'then', 'ios', 'hint', 'about', 'safe1', 'safe2', 'safe3', 'more', 'launch', 'was', 'free']) $(k).textContent = t[k];
   $('title').textContent = over ? t.ended : t.title;
   for (const k of ['until', 'codeLink', 'ios', 'hint', 'launch', 'price']) $(k).hidden = over;
+  $('sample').src = '../img/' + l + '/day.webp';
   $('lang').value = l;
 }
 for (const l in NAMES) $('lang').add(new Option(NAMES[l], l));
