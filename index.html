@@ -95,6 +95,11 @@ h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); }
 .soon { margin-top: 12px; font-size: .86rem; color: var(--on-night-muted); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
 .chip { font-size: .82rem; padding: 4px 12px; border-radius: 999px; background: #ffffff12; border: 1px solid #ffffff22; color: var(--on-night); }
+/* AI 베타단 5.0 배지 — 첫 화면 · 앱 받기 단추 아래 */
+.betadan { margin-top: 18px; }
+.betadan a { display: inline-block; line-height: 0; border-radius: 12px; }
+.betadan a:focus-visible { outline: 3px solid var(--moon); outline-offset: 3px; }
+.betadan img { height: auto; }
 .hero-phone { align-self: end; justify-self: center; position: relative; }
 .hero-phone .phone { transform: translateY(34px); }
 .moon-note { position: absolute; left: -112px; top: 96px; font: 700 1.25rem/1.25 var(--font-hand); color: var(--moon); transform: rotate(-6deg); max-width: 8em; }
@@ -267,6 +272,9 @@ footer a { color: var(--muted); }
           <span class="chip" data-k="chip2">구독 없음</span>
           <span class="chip" data-k="chip3">일기는 내 폰에만</span>
           <span class="chip" data-k="chip4">인터넷 없이 받아쓰기</span>
+        </div>
+        <div class="betadan">
+          <a href="https://betadan.kr/showcase/195" target="_blank" rel="noopener"><img src="https://betadan.kr/badge/195.svg" alt="FeelDiary · 손쉬운일기 베타단 소개" width="220" height="54"></a>
         </div>
       </div>
       <div class="hero-phone">
