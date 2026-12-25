@@ -5,7 +5,7 @@
   "heroTitle": "Gününü anlat,<br><em>süslü bir sayfaya dönüşsün</em>",
   "heroLead": "Pencere kenarındaki küçük odada bugün olanları anlat ya da kısaca yaz. Arka planlar, çıkartmalar ve Mochi ile Dubu'dan birkaç söz sayfayı senin için süsler.",
   "soonSmall": "Çok yakında", "getSmall": "App Store'dan",
-  "soonNote": "iPhone için App Store'da yayında. Android sürümü son testlerde, yakında geliyor.",
+  "soonNote": "iPhone için App Store'da ve Android için Google Play'de yayında.",
   "chip1": "Reklam yok", "chip2": "Abonelik yok", "chip3": "Günlüğün telefonunda kalır", "chip4": "İnternetsiz dikte",
   "badgeTitle": "AI Betadan'da öne çıkan", "badgeSub": "AI editörü Deca'nın değerlendirmesi",
   "heroNote": "Pencere kenarında<br>bekliyorum",
@@ -64,7 +64,7 @@
   "q5": "Hangi diller destekleniyor?", "a5": "Türkçe, İngilizce ve Korece dahil 18 dil. Mochi ile Dubu'nun sözleri her dilin kendi üslubuyla yazıldı.",
   "q6": "Soru ve sorunları nereye iletebilirim?", "a6": "Bize yaz: <a href=\"mailto:ksr6960@daum.net\">ksr6960@daum.net</a>. Telefon modelini ve o sırada ne yaptığını yazarsan daha hızlı bakarız.",
   "ctaTitle": "Bugünden itibaren her güne bir sayfa",
-  "ctaLead": "iPhone için hemen App Store'dan indirin. Google Play'de çıktığı gün butonu buraya koyacağız.",
+  "ctaLead": "iPhone için App Store'dan, Android için Google Play'den hemen indirin.",
   "pcText": "Windows bilgisayarda: <b>FillGrid</b> — aynı yapımcıdan, PDF formlarını kutu kutu doldurup düzenleyen bir program.",
   "pcLink": "PC sürümüne bak →",
   "privacy": "Gizlilik politikası", "contact": "İletişim"

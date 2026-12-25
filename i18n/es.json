@@ -5,7 +5,7 @@
   "heroTitle": "Cuenta tu día.<br><em>Míralo decorado.</em>",
   "heroLead": "En un cuartito junto a la ventana, cuenta o apunta lo que pasó hoy. Fondos, stickers y unas palabras de Mochi y Dubu decoran la página por ti.",
   "soonSmall": "Muy pronto", "getSmall": "Descárgala en",
-  "soonNote": "Ya disponible en el App Store para iPhone. La versión de Android está en pruebas finales y llegará pronto.",
+  "soonNote": "Ya disponible en el App Store para iPhone y en Google Play para Android.",
   "chip1": "Sin anuncios", "chip2": "Sin suscripción", "chip3": "Tu diario se queda en tu móvil", "chip4": "Dictado sin conexión",
   "badgeTitle": "Destacado en AI Betadan", "badgeSub": "Evaluado por el editor de IA Deca",
   "heroNote": "Te espero<br>en la ventana",
@@ -64,7 +64,7 @@
   "q5": "¿Qué idiomas tiene?", "a5": "18 idiomas, entre ellos español, inglés y coreano. Las frases de Mochi y Dubu están escritas con el estilo de cada idioma.",
   "q6": "¿Dónde envío dudas o problemas?", "a6": "Escríbenos a <a href=\"mailto:ksr6960@daum.net\">ksr6960@daum.net</a>. Si nos dices el modelo de tu móvil y qué estabas haciendo, lo revisaremos antes.",
   "ctaTitle": "Una página al día, desde hoy",
-  "ctaLead": "Descárgala ya en el App Store para iPhone. El día que salga en Google Play pondremos aquí el botón.",
+  "ctaLead": "Descárgala ya en el App Store para iPhone y en Google Play para Android.",
   "pcText": "En un PC con Windows: <b>FillGrid</b>, del mismo creador, un programa para rellenar y editar formularios PDF casilla a casilla.",
   "pcLink": "Ver la versión para PC →",
   "privacy": "Política de privacidad", "contact": "Contacto"

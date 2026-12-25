@@ -5,7 +5,7 @@
   "heroTitle": "Opowiedz o swoim dniu.<br><em>Zobacz go ozdobionym.</em>",
   "heroLead": "W małym pokoju przy oknie opowiedz albo krótko zapisz, co dziś się wydarzyło. Tła, naklejki i kilka słów od Mochi i Dubu same ozdobią stronę.",
   "soonSmall": "Już wkrótce", "getSmall": "Pobierz w",
-  "soonNote": "Już w App Store na iPhone'a. Wersja na Androida jest w ostatnich testach i pojawi się wkrótce.",
+  "soonNote": "Już w App Store na iPhone'a i w Google Play na Androida.",
   "chip1": "Bez reklam", "chip2": "Bez subskrypcji", "chip3": "Pamiętnik zostaje w twoim telefonie", "chip4": "Dyktowanie offline",
   "badgeTitle": "Wyróżnione na AI Betadan", "badgeSub": "Ocenione przez redaktora AI Decę",
   "heroNote": "Czekam<br>przy oknie",
@@ -64,7 +64,7 @@
   "q5": "Jakie języki są dostępne?", "a5": "18 języków, w tym polski, angielski i koreański. Słowa Mochi i Dubu są pisane w duchu każdego języka.",
   "q6": "Gdzie wysłać pytanie lub zgłosić problem?", "a6": "Napisz do nas: <a href=\"mailto:ksr6960@daum.net\">ksr6960@daum.net</a>. Podaj model telefonu i co się wtedy działo — szybciej to sprawdzimy.",
   "ctaTitle": "Od dziś: jedna strona dziennie",
-  "ctaLead": "Pobierz teraz z App Store na iPhone'a. Gdy pojawi się w Google Play, przycisk znajdziesz tutaj.",
+  "ctaLead": "Pobierz teraz z App Store na iPhone'a i z Google Play na Androida.",
   "pcText": "Na komputerze z Windows: <b>FillGrid</b> — od tego samego twórcy, program do wypełniania i poprawiania formularzy PDF pole po polu.",
   "pcLink": "Zobacz wersję na PC →",
   "privacy": "Polityka prywatności", "contact": "Kontakt"

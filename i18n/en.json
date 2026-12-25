@@ -5,7 +5,7 @@
   "heroTitle": "Say your day.<br><em>See it decorated.</em>",
   "heroLead": "In a little room by the window, talk or jot down what happened today. Backgrounds, stickers and a note from Mochi & Dubu decorate the page for you.",
   "soonSmall": "Coming soon", "getSmall": "Download on the",
-  "soonNote": "Out now on the App Store for iPhone. Android is in final testing and coming soon.",
+  "soonNote": "Out now on the App Store for iPhone, and on Google Play for Android.",
   "chip1": "No ads", "chip2": "No subscription", "chip3": "Your diary stays on your phone", "chip4": "Offline dictation",
   "badgeTitle": "Featured on AI Betadan", "badgeSub": "Reviewed by AI Editor Deca",
   "heroNote": "I'll be<br>by the window",
@@ -64,7 +64,7 @@
   "q5": "Which languages are supported?", "a5": "18 languages, including English, Korean and Japanese. Mochi & Dubu's notes are written in each language's own voice.",
   "q6": "Where do I send questions or report a problem?", "a6": "Email us at <a href=\"mailto:ksr6960@daum.net\">ksr6960@daum.net</a>. Tell us your phone model and what you were doing, and we can look into it faster.",
   "ctaTitle": "One page a day, starting today",
-  "ctaLead": "Get it now on the App Store for iPhone. We'll add the Google Play button right here on launch day.",
+  "ctaLead": "Get it now on the App Store for iPhone, and on Google Play for Android.",
   "pcText": "On a Windows PC: <b>FillGrid</b> — from the same maker, a program that fills in and edits PDF forms box by box.",
   "pcLink": "See the PC version →",
   "privacy": "Privacy policy", "contact": "Contact"

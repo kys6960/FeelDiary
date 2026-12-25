@@ -5,7 +5,7 @@
   "heroTitle": "Ceritakan harimu,<br><em>jadilah halaman yang cantik</em>",
   "heroLead": "Di kamar kecil dekat jendela, ceritakan atau tulis singkat apa yang terjadi hari ini. Latar, stiker, dan pesan kecil dari Mochi & Dubu menghias halamannya untukmu.",
   "soonSmall": "Segera hadir", "getSmall": "Unduh di",
-  "soonNote": "Sudah tersedia di App Store untuk iPhone. Versi Android sedang tahap uji akhir dan segera hadir.",
+  "soonNote": "Sudah tersedia di App Store untuk iPhone dan di Google Play untuk Android.",
   "chip1": "Tanpa iklan", "chip2": "Tanpa langganan", "chip3": "Diarimu tetap di ponselmu", "chip4": "Dikte tanpa internet",
   "badgeTitle": "Unggulan di AI Betadan", "badgeSub": "Dinilai editor AI Deca",
   "heroNote": "Aku tunggu<br>di dekat jendela",
@@ -64,7 +64,7 @@
   "q5": "Bahasa apa saja yang didukung?", "a5": "18 bahasa, termasuk Bahasa Indonesia, Inggris, dan Korea. Pesan Mochi & Dubu ditulis dengan gaya tiap bahasa.",
   "q6": "Ke mana mengirim pertanyaan atau melapor masalah?", "a6": "Kirim email ke <a href=\"mailto:ksr6960@daum.net\">ksr6960@daum.net</a>. Sebutkan model ponsel dan apa yang sedang kamu lakukan, supaya bisa kami cek lebih cepat.",
   "ctaTitle": "Mulai hari ini, satu halaman sehari",
-  "ctaLead": "Unduh sekarang di App Store untuk iPhone. Saat rilis di Google Play, tombolnya langsung kami pasang di sini.",
+  "ctaLead": "Unduh sekarang di App Store untuk iPhone dan di Google Play untuk Android.",
   "pcText": "Di PC Windows: <b>FillGrid</b> — dari pembuat yang sama, program untuk mengisi dan mengedit formulir PDF kotak demi kotak.",
   "pcLink": "Lihat versi PC →",
   "privacy": "Kebijakan privasi", "contact": "Kontak"

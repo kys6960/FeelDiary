@@ -5,7 +5,7 @@
   "heroTitle": "說一說，今天就變成<br><em>好看的一頁</em>",
   "heroLead": "在窗邊的小屋裡，說一說或簡單寫幾句今天發生的事。背景、貼紙，還有麻糬和豆腐的一句話，當天的頁面會自動裝飾好。",
   "soonSmall": "即將上架", "getSmall": "立即下載",
-  "soonNote": "iPhone 版已在 App Store 上架。Android 版正在做最後測試，很快就來。",
+  "soonNote": "iPhone 版已在 App Store 上架，Android 版已在 Google Play 上架。",
   "chip1": "沒有廣告", "chip2": "不用訂閱", "chip3": "日記只留在你的手機裡", "chip4": "離線語音輸入",
   "badgeTitle": "獲 AI Betadan 推薦", "badgeSub": "AI 主編 Deca 評測",
   "heroNote": "我在窗邊<br>等你喔",
@@ -64,7 +64,7 @@
   "q5": "支援哪些語言？", "a5": "支援中文、英文、韓文、日文等 18 種語言。麻糬和豆腐的話也依各語言的說話習慣來寫。",
   "q6": "有問題或故障要找誰？", "a6": "請寄信到 <a href=\"mailto:ksr6960@daum.net\">ksr6960@daum.net</a>。寫上手機型號和當時在做什麼，我們能更快處理。",
   "ctaTitle": "從今天開始，一日一頁",
-  "ctaLead": "iPhone 版現在就能在 App Store 下載。Google Play 上架當天，我們會把下載按鈕放在這裡。",
+  "ctaLead": "iPhone 版可在 App Store 下載，Android 版可在 Google Play 下載。",
   "pcText": "Windows 電腦上有 <b>FillGrid</b> — 同一作者出品，可以按格子填寫、修改收到的 PDF 表單。",
   "pcLink": "看看電腦版 →",
   "privacy": "隱私權政策", "contact": "聯絡我們"

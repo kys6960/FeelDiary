@@ -5,7 +5,7 @@
   "heroTitle": "Racontez votre journée.<br><em>Elle se décore toute seule.</em>",
   "heroLead": "Dans une petite chambre près de la fenêtre, racontez ou notez ce qui s'est passé aujourd'hui. Fonds, stickers et un petit mot de Mochi et Dubu décorent la page pour vous.",
   "soonSmall": "Bientôt", "getSmall": "Télécharger sur l'",
-  "soonNote": "Déjà disponible sur l'App Store pour iPhone. La version Android est en derniers tests et arrive bientôt.",
+  "soonNote": "Déjà disponible sur l'App Store pour iPhone et sur Google Play pour Android.",
   "chip1": "Sans pub", "chip2": "Sans abonnement", "chip3": "Votre journal reste sur votre téléphone", "chip4": "Dictée hors ligne",
   "badgeTitle": "Sélectionné sur AI Betadan", "badgeSub": "Évalué par l'éditeur IA Deca",
   "heroNote": "Je vous attends<br>à la fenêtre",
@@ -64,7 +64,7 @@
   "q5": "Quelles langues sont disponibles ?", "a5": "18 langues, dont le français, l'anglais et le coréen. Les petits mots de Mochi et Dubu sont écrits dans le ton de chaque langue.",
   "q6": "Où envoyer une question ou signaler un problème ?", "a6": "Écrivez-nous à <a href=\"mailto:ksr6960@daum.net\">ksr6960@daum.net</a>. Indiquez le modèle de votre téléphone et ce que vous faisiez : nous regarderons plus vite.",
   "ctaTitle": "Une page par jour, dès aujourd'hui",
-  "ctaLead": "Téléchargez-la dès maintenant sur l'App Store pour iPhone. Le jour de sa sortie sur Google Play, le bouton sera ici.",
+  "ctaLead": "Téléchargez-la dès maintenant sur l'App Store pour iPhone et sur Google Play pour Android.",
   "pcText": "Sur PC Windows : <b>FillGrid</b> — du même créateur, un logiciel pour remplir et modifier les formulaires PDF case par case.",
   "pcLink": "Voir la version PC →",
   "privacy": "Politique de confidentialité", "contact": "Contact"
