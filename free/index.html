@@ -84,10 +84,14 @@ function show(l) {
   document.documentElement.lang = { zh: 'zh-Hans', zh_Hant: 'zh-Hant' }[l] || l;
   $('name').textContent = l === 'ko' ? '손쉬운일기 (FeelDiary)' : 'FeelDiary';
   document.title = l === 'ko' ? '손쉬운일기 (FeelDiary) · iOS · Android' : 'FeelDiary · iOS · Android';
-  for (const k of ['about', 'soon', 'title', 'getSmall', 'getSmallPlay', 'proLead', 'more']) {
-    const el = $(k); el.textContent = t[k]; el.hidden = false;
-  }
-  if (l === 'tr') { $('getSmall').hidden = true; $('getSmallPlay').hidden = true; }
+  $('about').textContent = t.about;
+  $('soon').textContent = t.soonNote;
+  $('title').textContent = t.ctaTitle;
+  $('getSmall').textContent = t.getSmall;
+  $('getSmallPlay').textContent = t.getSmallPlay;
+  $('proLead').textContent = t.proLead;
+  $('more').textContent = t.more;
+  $('getSmall').hidden = $('getSmallPlay').hidden = l === 'tr';
   $('s1t').textContent = t.c2t; $('s1p').textContent = t.c2p;
   $('s2t').textContent = t.c1t; $('s2p').textContent = t.c1p;
   $('sample').src = '../img/' + l + '/day.webp';
